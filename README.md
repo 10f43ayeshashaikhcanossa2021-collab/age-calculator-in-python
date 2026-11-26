@@ -68,11 +68,7 @@ http://localhost:8501
 
 ## 🌐 Live Demo
 
-Add your deployed Streamlit application link here.
-
-## 💻 GitHub Repository
-
-Add your GitHub repository link here.
+https://age-calculator-in-python-7mra3mt3owc7yfxqv3yjtx.streamlit.app/
 
 ## 🎯 Project Objective
 
